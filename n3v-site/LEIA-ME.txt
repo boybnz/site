@@ -1,0 +1,12 @@
+SITE N3V TECH SYSTEM (arquivos estaticos)
+
+Para ver: de dois cliques em index.html (nao precisa instalar nada).
+Para publicar: envie TODOS os arquivos desta pasta (index.html, css, js, img, robots.txt)
+para uma hospedagem de sites (Hostinger, Locaweb, Netlify, GitHub Pages, etc.).
+
+O formulario de orcamento abre o WhatsApp (31) 98625-3749 com a mensagem pronta.
+
+Antes de divulgar:
+- Troque o CNPJ de exemplo no rodape (index.html, procure por 00.000.000/0001-00)
+- Troque o link do Reclame AQUI pelo perfil da empresa, quando existir
+- Peca a um advogado para revisar a Politica de Privacidade e os Termos de Uso
